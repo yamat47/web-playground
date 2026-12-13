@@ -3,7 +3,7 @@
 ARG NODE_VERSION=26
 FROM docker.io/library/node:${NODE_VERSION}-bookworm-slim
 
-ARG PNPM_VERSION=12.4.2
+ARG PNPM_VERSION=12.27.0
 
 ENV LANG=C.UTF-8 \
     # The pnpm store lives in a named volume (compose.yaml) so reinstalls are fast.
