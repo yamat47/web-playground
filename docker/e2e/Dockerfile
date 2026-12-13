@@ -3,7 +3,7 @@
 # the library; Dependabot bumps both, merge them together.
 FROM mcr.microsoft.com/playwright:v1.65.2-noble
 
-ARG PNPM_VERSION=12.4.2
+ARG PNPM_VERSION=12.27.0
 
 ENV LANG=C.UTF-8 \
     npm_config_store_dir=/pnpm/store
